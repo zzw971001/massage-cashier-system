@@ -1,0 +1,20 @@
+{
+  "name": "按摩院收银助手",
+  "appid": "__UNI__MASSAGE_POS",
+  "description": "按摩院收银移动端",
+  "versionName": "1.0.0",
+  "versionCode": "100",
+  "transformPx": false,
+  "app-plus": {
+    "usingComponents": true,
+    "nvueStyleCompiler": "uni-app",
+    "compilerVersion": 3
+  },
+  "mp-weixin": {
+    "appid": "",
+    "setting": {
+      "urlCheck": false
+    },
+    "usingComponents": true
+  }
+}

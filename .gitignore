@@ -1,0 +1,7 @@
+backend-java/target/
+frontend-vue2/node_modules/
+frontend-vue2/dist/
+uniapp-mobile/unpackage/
+.idea/
+.vscode/
+*.log
